@@ -23,7 +23,7 @@ export default function Home() {
       <FeaturesSection />
       
       {/* Properties Showcase Section */}
-      {/* <PropertiesShowcase /> */}
+      <PropertiesShowcase />
       
       {/* Partners Section */}
       <PartnersSection />
@@ -38,7 +38,7 @@ export default function Home() {
       <BlogSection />
       
       {/* FAQ Section */}
-      {/* <FAQSection /> */}
+      <FAQSection />
       
       <Footer />
     </div>
